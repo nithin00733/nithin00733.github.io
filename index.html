@@ -55,7 +55,7 @@
         /* Cards */
         .card {
             background-color: white;
-            padding: 15px;
+            padding: 30px;
             width: 350px;
             border: 2px solid black;
             margin: 20px auto;
@@ -79,21 +79,19 @@
 
         /* Buttons */
         button {
-            padding: 10px 20px;
-            background-color: blue;
+            padding: 12px 25px;
+            background: linear-gradient(45deg, red, orange);
             color: white;
             border: none;
-            border-radius: 25px;
+            border-radius: 30px;
             cursor: pointer;
-            margin: 8px;
-            font-size: 14px;
+            font-size: 15px;
             transition: 0.3s;
         }
 
         button:hover {
-            background: yellow;
-            color: black;
-            transform: scale(1.1);
+           transform: scale(1.2);
+            background: linear-gradient(45deg, purple, blue);
         }
 
         /* Footer */
@@ -117,6 +115,9 @@
                 width: 80%;
             }
         }
+        html {
+            scroll-behavior: smooth;
+        }
     </style>
 </head>
 
@@ -131,35 +132,91 @@
     </div>
 
     <!-- Home -->
-    <h1 id="home">Nithin's Portfolio</h1>
-    <img src="img.jpg" alt="Nithin Photo">
+     <div id="home" >
+        <h1 >Nithin's Portfolio</h1>
+        <img src="img.jpg" alt="Nithin Photo">
+        <h2>Welcome to My Portfolio</h2>
+        <p>I am Nithin, a future WEB Developer 🚀</p>
+
+     </div>
+    
 
     <!-- About -->
     <div class="card" id="about">
         <h2>About Me</h2>
-        <p>Name: Nithin</p>
-        <p>Age: 17</p>
+        <p>Username: Nithin_dev</p>
+        <button onclick="showName()">Show my Name</button>
+        <button onclick="showAge()">Show My Age</button>
+
+    <script>
+    function showAge() {
+        alert("I am 17 years old");
+        }
+    </script>
+    <script>
+    function showName() {
+        alert("I am Nithin");
+        }
+    </script>
+        
         <p>Hobby: Coding</p>
     </div>
 
     <!-- Skills -->
     <div class="card" id="skills">
         <h2>My Skills</h2>
-        <p>HTML</p>
-        <p>CSS</p>
-        <p>JavaScript (Learning)</p>
+        <div class="skills-box">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+        </div>
     </div>
+    <div class="card">
+        <h2>My Projects</h2>
+        <p>1. My Portfolio Website</p>
+        <p>2. Coming Soon...</p>
+    </div>
+    <p id="msg">Hello,I am Nithin</p>
+    <button onclick="changemsg()">Change Message</button>
+    <script>
+        function changemsg() {
+            document.getElementById("msg").innerHTML = "I am learning JavaScript 😎";
+        }
+    </script>
 
     <!-- Goal -->
     <div class="card">
         <h2>My Goal</h2>
         <p>My dream is to become a Full Stack Web Developer and build amazing websites 💻🔥</p>
     </div>
+        <p id="demo">I am learning coding</p>
+        <button onclick="changeText()">Click Me</button>
 
+    <script>
+    function changeText() {
+
+        document.getElementById("demo").innerHTML = "I am Future Full Stack Developer 🚀";
+    }
+        
+    </script>
+
+    <button onclick="changeColor()">Dark Mode</button>
+
+    <script>
+    function changeColor() {
+        document.body.style.background ="black"
+
+        document.body.style.color = "white"
+        }
+    </script>
+    
+   <button onclick="changeColor1()">Blue</button>
+
+   
     <!-- Contact -->
     <div class="card" id="contact">
         <h2>Contact Me</h2>
-        <p>Email: nithin@gmail.com</p>
+        <p>Email: r.nithin2304@gmail.com</p>
 
         <button onclick="window.open('https://instagram.com/trippy.__boy.___')">
             My Instagram
@@ -174,6 +231,9 @@
     <div class="footer">
         <p>© 2026 Nithin | Future Full Stack Developer 🚀</p>
     </div>
+    <script>
+        alert("Welcome to Nithin's Portfolio!");
+    </script>
 
 </body>
 </html>
